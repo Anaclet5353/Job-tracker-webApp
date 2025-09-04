@@ -1,0 +1,10 @@
+.wrap{ max-width: 520px; margin: 0 auto; }
+.sub{ color: var(--muted); margin-top: -6px; }
+.form{ display:flex; flex-direction: column; gap: 12px; margin-top: 10px; }
+label{ color: var(--muted); font-weight: 600; }
+.error{
+  background: rgba(255,107,107,0.15);
+  color: var(--danger);
+  padding: 10px 12px; border-radius: 12px; font-weight: 700;
+}
+.small{ color: var(--muted); margin-top: 10px; }

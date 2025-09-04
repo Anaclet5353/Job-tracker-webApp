@@ -1,0 +1,7 @@
+.card{ display:flex; flex-direction: column; gap: 10px; }
+.header{ display:flex; align-items: center; justify-content: space-between; gap: 12px; }
+.title{ margin:0; font-size: 18px; }
+.role{ margin: 3px 0 0; color: var(--muted); }
+.date{ color: var(--muted); margin: 0; }
+.details{ margin: 6px 0 0; line-height: 1.5; color: #d6def9; }
+.actions{ display:flex; gap: 10px; margin-top: 8px; }

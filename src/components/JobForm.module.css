@@ -1,0 +1,8 @@
+.form{ display:flex; flex-direction: column; gap: 14px; }
+.row{ display:grid; gap: 12px; }
+.row > div{ display:flex; flex-direction: column; gap: 6px; }
+label{ color: var(--muted); font-weight: 600; }
+@media (min-width: 768px){
+  .row{ grid-template-columns: 1fr 1fr; }
+}
+.actions{ display:flex; justify-content: flex-end; }

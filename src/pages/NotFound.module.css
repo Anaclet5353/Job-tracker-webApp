@@ -1,0 +1,10 @@
+.wrap{ text-align:center; padding: 50px 20px; }
+.big{
+  font-size: 84px;
+  font-weight: 900;
+  letter-spacing: 6px;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--primary);
+  margin-bottom: 6px;
+}
+.sub{ color: var(--muted); }

@@ -1,0 +1,98 @@
+:root{
+  --bg: #0b1020;
+  --card: #11182f;
+  --muted: #96a0c3;
+  --text: #ebf0ff;
+  --primary: #6c8bff;
+  --primary-2: #86a2ff;
+  --accent: #12d0b3;
+  --danger: #ff6b6b;
+  --warning: #ffb020;
+  --success: #2ecc71;
+  --radius: 16px;
+  --shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+*{ box-sizing: border-box; }
+
+html, body, #root{
+  height: 100%;
+}
+
+body{
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, #0b1020, #0a0f1a 60%);
+  color: var(--text);
+}
+
+a{ color: var(--primary-2); text-decoration: none; }
+a:hover{ text-decoration: underline; }
+
+.container{
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+  padding: 24px 0 60px;
+}
+
+.card{
+  background: linear-gradient(180deg, var(--card), #0d1430);
+  border: 1px solid rgba(255,255,255,0.06);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 20px;
+}
+
+.input, select, textarea{
+  width: 100%;
+  background: #0b1330;
+  border: 1px solid rgba(255,255,255,0.08);
+  color: var(--text);
+  padding: 12px 14px;
+  border-radius: 12px;
+  outline: none;
+  transition: border 120ms ease;
+}
+
+.input:focus, select:focus, textarea:focus{
+  border-color: var(--primary);
+}
+
+.btn{
+  appearance: none;
+  border: 0;
+  background: linear-gradient(180deg, var(--primary), var(--primary-2));
+  color: white;
+  font-weight: 600;
+  padding: 10px 16px;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  transition: transform 120ms ease, filter 120ms ease;
+}
+.btn:hover{ transform: translateY(-1px); filter: brightness(1.05); }
+.btn.ghost{
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.grid{
+  display: grid;
+  gap: 16px;
+}
+
+.status{
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.status.applied{ background: rgba(255,176,32,0.15); color: var(--warning); }
+.status.interviewed{ background: rgba(46,204,113,0.15); color: var(--success); }
+.status.rejected{ background: rgba(255,107,107,0.15); color: var(--danger); }
+
+@media (min-width: 768px){
+  .grid.cols-2{ grid-template-columns: 1fr 1fr; }
+  .grid.cols-3{ grid-template-columns: repeat(3, 1fr); }
+}

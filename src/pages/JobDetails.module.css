@@ -1,0 +1,10 @@
+.wrap{ max-width: 720px; margin: 0 auto; }
+.header{ display:flex; align-items:center; justify-content: space-between; }
+.form{ display:flex; flex-direction: column; gap: 12px; margin-top: 10px; }
+.row{ display:grid; gap: 12px; }
+.row > div{ display:flex; flex-direction: column; gap: 6px; }
+label{ color: var(--muted); font-weight: 600; }
+@media (min-width: 768px){
+  .row{ grid-template-columns: 1fr 1fr; }
+}
+.actions{ display:flex; gap: 10px; justify-content: flex-end; }

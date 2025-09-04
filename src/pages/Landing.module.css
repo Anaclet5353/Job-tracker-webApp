@@ -1,0 +1,26 @@
+.hero{ display:grid; gap: 24px; align-items: center; }
+.left h1{ margin: 0 0 10px; font-size: clamp(28px, 5vw, 42px); }
+.sub{ color: #c7d2ff; line-height: 1.6; }
+.cta{ display:flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.right{ display:flex; justify-content: center; }
+.cardy{
+  position: relative;
+  width: min(420px, 90%);
+  height: 260px;
+  background: #0c1435;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+.circle, .circle2{
+  position:absolute; border-radius: 999px; filter: blur(30px); opacity: 0.6;
+}
+.circle{ width: 160px; height: 160px; background: var(--primary); top: -20px; left: -20px; }
+.circle2{ width: 140px; height: 140px; background: var(--accent); bottom: -20px; right: -20px; }
+.mock{
+  position:absolute; inset: 0; display:grid; place-items: center; gap: 12px; padding: 20px;
+}
+.line{ width: 80%; height: 12px; background: rgba(255,255,255,0.08); border-radius: 999px; }
+@media (min-width: 900px){
+  .hero{ grid-template-columns: 1.2fr 1fr; }
+}
